@@ -1,0 +1,1 @@
+"""Campus Tasks backend package."""
